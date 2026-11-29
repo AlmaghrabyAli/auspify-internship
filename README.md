@@ -115,10 +115,10 @@ Short walkthrough videos for each project are stored in the [videos](videos) fol
 
 | Task | Video | Status |
 |---|---|---|
-| Task 1 - Portfolio | [Watch](videos/task-1-portfolio.mp4) | Available |
-| Task 3 - Expense Tracker | [Watch](videos/task-3-expense-tracker.mp4) | Available |
-| Task 4 - Bazaaro | [Watch](videos/task-4-bazaaro.mp4) | Available |
-| Task 6 - Darsly | [Watch](videos/task-6-darsly.mp4) | Available |
+| Task 1 - Portfolio | [Watch](https://github.com/AlmaghrabyAli/auspify-internship/raw/main/videos/task-1-portfolio.mp4) | Available |
+| Task 3 - Expense Tracker | [Watch](https://github.com/AlmaghrabyAli/auspify-internship/raw/main/videos/task-3-expense-tracker.mp4) | Available |
+| Task 4 - Bazaaro | [Watch](https://github.com/AlmaghrabyAli/auspify-internship/raw/main/videos/task-4-bazaaro.mp4) | Available |
+| Task 6 - Darsly | [Watch](https://github.com/AlmaghrabyAli/auspify-internship/raw/main/videos/task-6-darsly.mp4) | Available |
 
 ## How the work maps to the evaluation criteria
 
