@@ -115,10 +115,10 @@ Short walkthrough videos for each project are stored in the [videos](videos) fol
 
 | Task | Video | Status |
 |---|---|---|
-| Task 1 - Portfolio | videos/task-1-portfolio | Coming soon |
-| Task 3 - Expense Tracker | videos/task-3-expense-tracker | Coming soon |
-| Task 4 - Bazaaro | videos/task-4-bazaaro | Coming soon |
-| Task 6 - Darsly | videos/task-6-darsly | Coming soon |
+| Task 1 - Portfolio | [Watch](videos/task-1-portfolio.mp4) | Available |
+| Task 3 - Expense Tracker | [Watch](videos/task-3-expense-tracker.mp4) | Available |
+| Task 4 - Bazaaro | [Watch](videos/task-4-bazaaro.mp4) | Available |
+| Task 6 - Darsly | [Watch](videos/task-6-darsly.mp4) | Available |
 
 ## How the work maps to the evaluation criteria
 
@@ -139,7 +139,7 @@ auspify-internship/
 |-- README.md                    # this file (index of all tasks)
 |-- screenshots/
 |   `-- task-1-portfolio/        # Portfolio screenshots (other tasks link to their own repos)
-`-- videos/                      # demo videos and how to add them
+`-- videos/                      # demo walkthrough videos
 ```
 
 Source code lives in the four project repositories linked above. This repository only indexes them.

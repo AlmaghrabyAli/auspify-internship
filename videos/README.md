@@ -1,15 +1,12 @@
 # Demo videos
 
-Short walkthrough video for each project (about 2 to 3 minutes each).
+Walkthrough video of each live project.
 
-## Expected file names
+| Task | Project | Video |
+|---|---|---|
+| Task 1 | Personal Portfolio | [task-1-portfolio.mp4](task-1-portfolio.mp4) |
+| Task 3 | Expense Tracker | [task-3-expense-tracker.mp4](task-3-expense-tracker.mp4) |
+| Task 4 | Bazaaro (E-Commerce) | [task-4-bazaaro.mp4](task-4-bazaaro.mp4) |
+| Task 6 | Darsly (Learning Management System) | [task-6-darsly.mp4](task-6-darsly.mp4) |
 
-- `task-1-portfolio.mp4`
-- `task-3-expense-tracker.mp4`
-- `task-4-bazaaro.mp4`
-- `task-6-darsly.mp4`
-
-## Notes
-
-- GitHub rejects any single file larger than 100 MB. Compress each video (for example 1080p, under 50 MB).
-- If a video is too large, upload it to YouTube as **Unlisted** (or to Google Drive with link sharing) and add the link to the table in the root README instead.
+Live apps, source code and screenshots are listed in the [main README](../README.md).
